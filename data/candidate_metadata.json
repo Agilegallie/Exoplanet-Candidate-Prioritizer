@@ -1,0 +1,1812 @@
+[
+  {
+    "name": "Kepler-442 b analog",
+    "tic_id": "TIC 390017112",
+    "stellar_teff_k": 5463,
+    "stellar_radius_rsun": 0.6,
+    "stellar_mass_msun": 0.61,
+    "orbital_period_days": 112.3,
+    "planet_radius_rearth": 1.34,
+    "distance_pc": 342
+  },
+  {
+    "name": "TRAPPIST-1 e analog",
+    "tic_id": "TIC 278892590",
+    "stellar_teff_k": 2559,
+    "stellar_radius_rsun": 0.12,
+    "stellar_mass_msun": 0.09,
+    "orbital_period_days": 6.1,
+    "planet_radius_rearth": 0.92,
+    "distance_pc": 12.4
+  },
+  {
+    "name": "LHS 1140 b analog",
+    "tic_id": "TIC 98796344",
+    "stellar_teff_k": 3216,
+    "stellar_radius_rsun": 0.21,
+    "stellar_mass_msun": 0.18,
+    "orbital_period_days": 24.7,
+    "planet_radius_rearth": 1.73,
+    "distance_pc": 12.5
+  },
+  {
+    "name": "K2-18 b analog",
+    "tic_id": "TIC 233304214",
+    "stellar_teff_k": 3457,
+    "stellar_radius_rsun": 0.41,
+    "stellar_mass_msun": 0.36,
+    "orbital_period_days": 32.9,
+    "planet_radius_rearth": 2.61,
+    "distance_pc": 38.0
+  },
+  {
+    "name": "TOI-700 d analog",
+    "tic_id": "TIC 150428135",
+    "stellar_teff_k": 3480,
+    "stellar_radius_rsun": 0.42,
+    "stellar_mass_msun": 0.42,
+    "orbital_period_days": 37.4,
+    "planet_radius_rearth": 1.19,
+    "distance_pc": 31.1
+  },
+  {
+    "name": "EVT-005",
+    "tic_id": "TIC 100000005",
+    "stellar_teff_k": 3237.1,
+    "stellar_radius_rsun": 1.37,
+    "stellar_mass_msun": 0.858,
+    "orbital_period_days": 16.51,
+    "planet_radius_rearth": 3.76,
+    "distance_pc": 139.7
+  },
+  {
+    "name": "EVT-006",
+    "tic_id": "TIC 100000006",
+    "stellar_teff_k": 3854.4,
+    "stellar_radius_rsun": 1.054,
+    "stellar_mass_msun": 0.949,
+    "orbital_period_days": 29.01,
+    "planet_radius_rearth": 1.28,
+    "distance_pc": 246.4
+  },
+  {
+    "name": "EVT-007",
+    "tic_id": "TIC 100000007",
+    "stellar_teff_k": 4398.5,
+    "stellar_radius_rsun": 0.97,
+    "stellar_mass_msun": 0.67,
+    "orbital_period_days": 228.16,
+    "planet_radius_rearth": 1.55,
+    "distance_pc": 176.3
+  },
+  {
+    "name": "EVT-008",
+    "tic_id": "TIC 100000008",
+    "stellar_teff_k": 3499.1,
+    "stellar_radius_rsun": 1.25,
+    "stellar_mass_msun": 1.124,
+    "orbital_period_days": 221.37,
+    "planet_radius_rearth": 3.12,
+    "distance_pc": 203.0
+  },
+  {
+    "name": "EVT-009",
+    "tic_id": "TIC 100000009",
+    "stellar_teff_k": 4477.9,
+    "stellar_radius_rsun": 1.159,
+    "stellar_mass_msun": 1.106,
+    "orbital_period_days": 79.01,
+    "planet_radius_rearth": 2.57,
+    "distance_pc": 214.5
+  },
+  {
+    "name": "EVT-010",
+    "tic_id": "TIC 100000010",
+    "stellar_teff_k": 6026.4,
+    "stellar_radius_rsun": 1.161,
+    "stellar_mass_msun": 0.735,
+    "orbital_period_days": 53.65,
+    "planet_radius_rearth": 1.76,
+    "distance_pc": 158.5
+  },
+  {
+    "name": "EVT-011",
+    "tic_id": "TIC 100000011",
+    "stellar_teff_k": 5327.0,
+    "stellar_radius_rsun": 0.652,
+    "stellar_mass_msun": 1.001,
+    "orbital_period_days": 126.28,
+    "planet_radius_rearth": 3.66,
+    "distance_pc": 98.7
+  },
+  {
+    "name": "EVT-012",
+    "tic_id": "TIC 100000012",
+    "stellar_teff_k": 6184.8,
+    "stellar_radius_rsun": 0.748,
+    "stellar_mass_msun": 1.054,
+    "orbital_period_days": 209.81,
+    "planet_radius_rearth": 3.16,
+    "distance_pc": 118.7
+  },
+  {
+    "name": "EVT-013",
+    "tic_id": "TIC 100000013",
+    "stellar_teff_k": 3256.1,
+    "stellar_radius_rsun": 0.749,
+    "stellar_mass_msun": 0.932,
+    "orbital_period_days": 259.6,
+    "planet_radius_rearth": 1.72,
+    "distance_pc": 243.1
+  },
+  {
+    "name": "EVT-014",
+    "tic_id": "TIC 100000014",
+    "stellar_teff_k": 3356.7,
+    "stellar_radius_rsun": 1.231,
+    "stellar_mass_msun": 0.707,
+    "orbital_period_days": 256.77,
+    "planet_radius_rearth": 1.62,
+    "distance_pc": 162.3
+  },
+  {
+    "name": "EVT-015",
+    "tic_id": "TIC 100000015",
+    "stellar_teff_k": 4600.3,
+    "stellar_radius_rsun": 1.135,
+    "stellar_mass_msun": 0.802,
+    "orbital_period_days": 32.21,
+    "planet_radius_rearth": 3.17,
+    "distance_pc": 235.5
+  },
+  {
+    "name": "EVT-016",
+    "tic_id": "TIC 100000016",
+    "stellar_teff_k": 5648.0,
+    "stellar_radius_rsun": 0.661,
+    "stellar_mass_msun": 0.594,
+    "orbital_period_days": 47.05,
+    "planet_radius_rearth": 1.57,
+    "distance_pc": 113.2
+  },
+  {
+    "name": "EVT-017",
+    "tic_id": "TIC 100000017",
+    "stellar_teff_k": 5049.7,
+    "stellar_radius_rsun": 0.896,
+    "stellar_mass_msun": 0.862,
+    "orbital_period_days": 215.6,
+    "planet_radius_rearth": 1.37,
+    "distance_pc": 138.8
+  },
+  {
+    "name": "EVT-018",
+    "tic_id": "TIC 100000018",
+    "stellar_teff_k": 4801.8,
+    "stellar_radius_rsun": 0.925,
+    "stellar_mass_msun": 1.093,
+    "orbital_period_days": 45.4,
+    "planet_radius_rearth": 1.8,
+    "distance_pc": 151.1
+  },
+  {
+    "name": "EVT-019",
+    "tic_id": "TIC 100000019",
+    "stellar_teff_k": 4043.2,
+    "stellar_radius_rsun": 0.811,
+    "stellar_mass_msun": 0.837,
+    "orbital_period_days": 19.86,
+    "planet_radius_rearth": 2.41,
+    "distance_pc": 126.5
+  },
+  {
+    "name": "EVT-020",
+    "tic_id": "TIC 100000020",
+    "stellar_teff_k": 4742.5,
+    "stellar_radius_rsun": 0.695,
+    "stellar_mass_msun": 1.055,
+    "orbital_period_days": 51.23,
+    "planet_radius_rearth": 1.76,
+    "distance_pc": 165.5
+  },
+  {
+    "name": "EVT-021",
+    "tic_id": "TIC 100000021",
+    "stellar_teff_k": 4700.6,
+    "stellar_radius_rsun": 1.307,
+    "stellar_mass_msun": 0.77,
+    "orbital_period_days": 367.16,
+    "planet_radius_rearth": 1.75,
+    "distance_pc": 226.9
+  },
+  {
+    "name": "EVT-022",
+    "tic_id": "TIC 100000022",
+    "stellar_teff_k": 5026.7,
+    "stellar_radius_rsun": 0.662,
+    "stellar_mass_msun": 0.87,
+    "orbital_period_days": 310.14,
+    "planet_radius_rearth": 1.94,
+    "distance_pc": 52.9
+  },
+  {
+    "name": "EVT-023",
+    "tic_id": "TIC 100000023",
+    "stellar_teff_k": 5314.6,
+    "stellar_radius_rsun": 1.343,
+    "stellar_mass_msun": 0.535,
+    "orbital_period_days": 175.11,
+    "planet_radius_rearth": 1.27,
+    "distance_pc": 70.4
+  },
+  {
+    "name": "EVT-024",
+    "tic_id": "TIC 100000024",
+    "stellar_teff_k": 5154.0,
+    "stellar_radius_rsun": 0.719,
+    "stellar_mass_msun": 0.821,
+    "orbital_period_days": 246.92,
+    "planet_radius_rearth": 1.66,
+    "distance_pc": 152.4
+  },
+  {
+    "name": "EVT-025",
+    "tic_id": "TIC 100000025",
+    "stellar_teff_k": 5460.9,
+    "stellar_radius_rsun": 1.231,
+    "stellar_mass_msun": 0.775,
+    "orbital_period_days": 265.97,
+    "planet_radius_rearth": 3.3,
+    "distance_pc": 22.0
+  },
+  {
+    "name": "EVT-026",
+    "tic_id": "TIC 100000026",
+    "stellar_teff_k": 4447.3,
+    "stellar_radius_rsun": 0.846,
+    "stellar_mass_msun": 0.766,
+    "orbital_period_days": 369.41,
+    "planet_radius_rearth": 2.56,
+    "distance_pc": 201.8
+  },
+  {
+    "name": "EVT-027",
+    "tic_id": "TIC 100000027",
+    "stellar_teff_k": 5793.4,
+    "stellar_radius_rsun": 1.111,
+    "stellar_mass_msun": 1.006,
+    "orbital_period_days": 186.77,
+    "planet_radius_rearth": 1.65,
+    "distance_pc": 44.7
+  },
+  {
+    "name": "EVT-028",
+    "tic_id": "TIC 100000028",
+    "stellar_teff_k": 4649.2,
+    "stellar_radius_rsun": 0.971,
+    "stellar_mass_msun": 0.866,
+    "orbital_period_days": 204.06,
+    "planet_radius_rearth": 1.06,
+    "distance_pc": 31.2
+  },
+  {
+    "name": "EVT-029",
+    "tic_id": "TIC 100000029",
+    "stellar_teff_k": 3960.0,
+    "stellar_radius_rsun": 1.272,
+    "stellar_mass_msun": 0.772,
+    "orbital_period_days": 314.47,
+    "planet_radius_rearth": 1.05,
+    "distance_pc": 40.6
+  },
+  {
+    "name": "EVT-030",
+    "tic_id": "TIC 100000030",
+    "stellar_teff_k": 4391.4,
+    "stellar_radius_rsun": 0.648,
+    "stellar_mass_msun": 1.198,
+    "orbital_period_days": 86.78,
+    "planet_radius_rearth": 1.4,
+    "distance_pc": 111.5
+  },
+  {
+    "name": "EVT-031",
+    "tic_id": "TIC 100000031",
+    "stellar_teff_k": 4778.0,
+    "stellar_radius_rsun": 1.191,
+    "stellar_mass_msun": 0.939,
+    "orbital_period_days": 309.77,
+    "planet_radius_rearth": 2.34,
+    "distance_pc": 221.1
+  },
+  {
+    "name": "EVT-032",
+    "tic_id": "TIC 100000032",
+    "stellar_teff_k": 5827.8,
+    "stellar_radius_rsun": 0.998,
+    "stellar_mass_msun": 0.585,
+    "orbital_period_days": 373.21,
+    "planet_radius_rearth": 0.93,
+    "distance_pc": 43.9
+  },
+  {
+    "name": "EVT-033",
+    "tic_id": "TIC 100000033",
+    "stellar_teff_k": 3954.8,
+    "stellar_radius_rsun": 1.018,
+    "stellar_mass_msun": 1.051,
+    "orbital_period_days": 243.95,
+    "planet_radius_rearth": 1.21,
+    "distance_pc": 165.8
+  },
+  {
+    "name": "EVT-034",
+    "tic_id": "TIC 100000034",
+    "stellar_teff_k": 4785.3,
+    "stellar_radius_rsun": 0.628,
+    "stellar_mass_msun": 0.528,
+    "orbital_period_days": 320.62,
+    "planet_radius_rearth": 2.84,
+    "distance_pc": 35.7
+  },
+  {
+    "name": "EVT-035",
+    "tic_id": "TIC 100000035",
+    "stellar_teff_k": 5990.2,
+    "stellar_radius_rsun": 0.739,
+    "stellar_mass_msun": 1.16,
+    "orbital_period_days": 177.12,
+    "planet_radius_rearth": 2.41,
+    "distance_pc": 69.2
+  },
+  {
+    "name": "EVT-036",
+    "tic_id": "TIC 100000036",
+    "stellar_teff_k": 3632.6,
+    "stellar_radius_rsun": 0.843,
+    "stellar_mass_msun": 0.617,
+    "orbital_period_days": 170.43,
+    "planet_radius_rearth": 1.68,
+    "distance_pc": 160.1
+  },
+  {
+    "name": "EVT-037",
+    "tic_id": "TIC 100000037",
+    "stellar_teff_k": 4045.6,
+    "stellar_radius_rsun": 0.628,
+    "stellar_mass_msun": 0.625,
+    "orbital_period_days": 322.82,
+    "planet_radius_rearth": 1.47,
+    "distance_pc": 200.0
+  },
+  {
+    "name": "EVT-038",
+    "tic_id": "TIC 100000038",
+    "stellar_teff_k": 5422.8,
+    "stellar_radius_rsun": 1.194,
+    "stellar_mass_msun": 1.142,
+    "orbital_period_days": 378.29,
+    "planet_radius_rearth": 3.08,
+    "distance_pc": 173.8
+  },
+  {
+    "name": "EVT-039",
+    "tic_id": "TIC 100000039",
+    "stellar_teff_k": 6051.5,
+    "stellar_radius_rsun": 1.299,
+    "stellar_mass_msun": 0.815,
+    "orbital_period_days": 98.99,
+    "planet_radius_rearth": 1.47,
+    "distance_pc": 201.7
+  },
+  {
+    "name": "EVT-040",
+    "tic_id": "TIC 100000040",
+    "stellar_teff_k": 3408.6,
+    "stellar_radius_rsun": 0.895,
+    "stellar_mass_msun": 0.848,
+    "orbital_period_days": 50.64,
+    "planet_radius_rearth": 1.07,
+    "distance_pc": 184.6
+  },
+  {
+    "name": "EVT-041",
+    "tic_id": "TIC 100000041",
+    "stellar_teff_k": 6036.3,
+    "stellar_radius_rsun": 0.8,
+    "stellar_mass_msun": 0.672,
+    "orbital_period_days": 255.53,
+    "planet_radius_rearth": 3.04,
+    "distance_pc": 50.3
+  },
+  {
+    "name": "EVT-042",
+    "tic_id": "TIC 100000042",
+    "stellar_teff_k": 5020.8,
+    "stellar_radius_rsun": 1.395,
+    "stellar_mass_msun": 0.559,
+    "orbital_period_days": 8.07,
+    "planet_radius_rearth": 2.16,
+    "distance_pc": 142.3
+  },
+  {
+    "name": "EVT-043",
+    "tic_id": "TIC 100000043",
+    "stellar_teff_k": 5543.0,
+    "stellar_radius_rsun": 0.94,
+    "stellar_mass_msun": 1.141,
+    "orbital_period_days": 313.57,
+    "planet_radius_rearth": 0.92,
+    "distance_pc": 238.3
+  },
+  {
+    "name": "EVT-044",
+    "tic_id": "TIC 100000044",
+    "stellar_teff_k": 3738.7,
+    "stellar_radius_rsun": 1.082,
+    "stellar_mass_msun": 0.744,
+    "orbital_period_days": 340.45,
+    "planet_radius_rearth": 0.87,
+    "distance_pc": 226.3
+  },
+  {
+    "name": "EVT-045",
+    "tic_id": "TIC 100000045",
+    "stellar_teff_k": 4280.3,
+    "stellar_radius_rsun": 1.016,
+    "stellar_mass_msun": 0.896,
+    "orbital_period_days": 299.81,
+    "planet_radius_rearth": 1.28,
+    "distance_pc": 124.3
+  },
+  {
+    "name": "EVT-046",
+    "tic_id": "TIC 100000046",
+    "stellar_teff_k": 4573.3,
+    "stellar_radius_rsun": 0.916,
+    "stellar_mass_msun": 0.803,
+    "orbital_period_days": 157.1,
+    "planet_radius_rearth": 3.32,
+    "distance_pc": 158.3
+  },
+  {
+    "name": "EVT-047",
+    "tic_id": "TIC 100000047",
+    "stellar_teff_k": 5338.1,
+    "stellar_radius_rsun": 0.682,
+    "stellar_mass_msun": 0.742,
+    "orbital_period_days": 388.27,
+    "planet_radius_rearth": 1.23,
+    "distance_pc": 195.9
+  },
+  {
+    "name": "EVT-048",
+    "tic_id": "TIC 100000048",
+    "stellar_teff_k": 6117.1,
+    "stellar_radius_rsun": 1.384,
+    "stellar_mass_msun": 0.82,
+    "orbital_period_days": 235.07,
+    "planet_radius_rearth": 0.93,
+    "distance_pc": 25.8
+  },
+  {
+    "name": "EVT-049",
+    "tic_id": "TIC 100000049",
+    "stellar_teff_k": 3528.3,
+    "stellar_radius_rsun": 1.083,
+    "stellar_mass_msun": 0.825,
+    "orbital_period_days": 323.89,
+    "planet_radius_rearth": 2.84,
+    "distance_pc": 184.9
+  },
+  {
+    "name": "EVT-050",
+    "tic_id": "TIC 100000050",
+    "stellar_teff_k": 5705.4,
+    "stellar_radius_rsun": 1.015,
+    "stellar_mass_msun": 0.971,
+    "orbital_period_days": 209.38,
+    "planet_radius_rearth": 0.97,
+    "distance_pc": 136.6
+  },
+  {
+    "name": "EVT-051",
+    "tic_id": "TIC 100000051",
+    "stellar_teff_k": 3235.4,
+    "stellar_radius_rsun": 1.067,
+    "stellar_mass_msun": 1.181,
+    "orbital_period_days": 66.99,
+    "planet_radius_rearth": 3.75,
+    "distance_pc": 152.2
+  },
+  {
+    "name": "EVT-052",
+    "tic_id": "TIC 100000052",
+    "stellar_teff_k": 4314.3,
+    "stellar_radius_rsun": 1.353,
+    "stellar_mass_msun": 0.83,
+    "orbital_period_days": 275.64,
+    "planet_radius_rearth": 1.59,
+    "distance_pc": 35.1
+  },
+  {
+    "name": "EVT-053",
+    "tic_id": "TIC 100000053",
+    "stellar_teff_k": 5626.2,
+    "stellar_radius_rsun": 0.647,
+    "stellar_mass_msun": 0.661,
+    "orbital_period_days": 124.9,
+    "planet_radius_rearth": 2.14,
+    "distance_pc": 98.0
+  },
+  {
+    "name": "EVT-054",
+    "tic_id": "TIC 100000054",
+    "stellar_teff_k": 3303.2,
+    "stellar_radius_rsun": 0.647,
+    "stellar_mass_msun": 0.778,
+    "orbital_period_days": 99.09,
+    "planet_radius_rearth": 3.44,
+    "distance_pc": 86.0
+  },
+  {
+    "name": "EVT-055",
+    "tic_id": "TIC 100000055",
+    "stellar_teff_k": 5858.4,
+    "stellar_radius_rsun": 0.636,
+    "stellar_mass_msun": 1.159,
+    "orbital_period_days": 282.7,
+    "planet_radius_rearth": 3.96,
+    "distance_pc": 80.1
+  },
+  {
+    "name": "EVT-056",
+    "tic_id": "TIC 100000056",
+    "stellar_teff_k": 3287.2,
+    "stellar_radius_rsun": 0.801,
+    "stellar_mass_msun": 0.665,
+    "orbital_period_days": 64.25,
+    "planet_radius_rearth": 2.65,
+    "distance_pc": 65.2
+  },
+  {
+    "name": "EVT-057",
+    "tic_id": "TIC 100000057",
+    "stellar_teff_k": 5401.6,
+    "stellar_radius_rsun": 0.746,
+    "stellar_mass_msun": 1.132,
+    "orbital_period_days": 153.85,
+    "planet_radius_rearth": 3.39,
+    "distance_pc": 58.7
+  },
+  {
+    "name": "EVT-058",
+    "tic_id": "TIC 100000058",
+    "stellar_teff_k": 5281.1,
+    "stellar_radius_rsun": 0.666,
+    "stellar_mass_msun": 0.792,
+    "orbital_period_days": 347.77,
+    "planet_radius_rearth": 1.62,
+    "distance_pc": 24.3
+  },
+  {
+    "name": "EVT-059",
+    "tic_id": "TIC 100000059",
+    "stellar_teff_k": 3563.6,
+    "stellar_radius_rsun": 0.834,
+    "stellar_mass_msun": 1.013,
+    "orbital_period_days": 145.76,
+    "planet_radius_rearth": 2.21,
+    "distance_pc": 108.9
+  },
+  {
+    "name": "EVT-060",
+    "tic_id": "TIC 100000060",
+    "stellar_teff_k": 5048.4,
+    "stellar_radius_rsun": 1.128,
+    "stellar_mass_msun": 0.704,
+    "orbital_period_days": 63.57,
+    "planet_radius_rearth": 3.23,
+    "distance_pc": 47.5
+  },
+  {
+    "name": "EVT-061",
+    "tic_id": "TIC 100000061",
+    "stellar_teff_k": 4827.8,
+    "stellar_radius_rsun": 1.158,
+    "stellar_mass_msun": 0.826,
+    "orbital_period_days": 59.33,
+    "planet_radius_rearth": 3.06,
+    "distance_pc": 240.3
+  },
+  {
+    "name": "EVT-062",
+    "tic_id": "TIC 100000062",
+    "stellar_teff_k": 5731.1,
+    "stellar_radius_rsun": 1.076,
+    "stellar_mass_msun": 0.639,
+    "orbital_period_days": 171.74,
+    "planet_radius_rearth": 1.01,
+    "distance_pc": 111.3
+  },
+  {
+    "name": "EVT-063",
+    "tic_id": "TIC 100000063",
+    "stellar_teff_k": 3317.5,
+    "stellar_radius_rsun": 0.757,
+    "stellar_mass_msun": 0.863,
+    "orbital_period_days": 388.28,
+    "planet_radius_rearth": 1.35,
+    "distance_pc": 192.2
+  },
+  {
+    "name": "EVT-064",
+    "tic_id": "TIC 100000064",
+    "stellar_teff_k": 3578.8,
+    "stellar_radius_rsun": 0.743,
+    "stellar_mass_msun": 1.041,
+    "orbital_period_days": 356.44,
+    "planet_radius_rearth": 3.46,
+    "distance_pc": 61.1
+  },
+  {
+    "name": "EVT-065",
+    "tic_id": "TIC 100000065",
+    "stellar_teff_k": 3437.9,
+    "stellar_radius_rsun": 0.836,
+    "stellar_mass_msun": 0.983,
+    "orbital_period_days": 215.14,
+    "planet_radius_rearth": 2.98,
+    "distance_pc": 198.8
+  },
+  {
+    "name": "EVT-066",
+    "tic_id": "TIC 100000066",
+    "stellar_teff_k": 3541.0,
+    "stellar_radius_rsun": 1.208,
+    "stellar_mass_msun": 0.913,
+    "orbital_period_days": 262.87,
+    "planet_radius_rearth": 1.04,
+    "distance_pc": 70.1
+  },
+  {
+    "name": "EVT-067",
+    "tic_id": "TIC 100000067",
+    "stellar_teff_k": 3771.9,
+    "stellar_radius_rsun": 0.956,
+    "stellar_mass_msun": 0.516,
+    "orbital_period_days": 155.94,
+    "planet_radius_rearth": 1.41,
+    "distance_pc": 34.9
+  },
+  {
+    "name": "EVT-068",
+    "tic_id": "TIC 100000068",
+    "stellar_teff_k": 5581.2,
+    "stellar_radius_rsun": 1.205,
+    "stellar_mass_msun": 0.878,
+    "orbital_period_days": 34.7,
+    "planet_radius_rearth": 1.1,
+    "distance_pc": 41.0
+  },
+  {
+    "name": "EVT-069",
+    "tic_id": "TIC 100000069",
+    "stellar_teff_k": 4142.1,
+    "stellar_radius_rsun": 0.909,
+    "stellar_mass_msun": 0.669,
+    "orbital_period_days": 111.18,
+    "planet_radius_rearth": 2.54,
+    "distance_pc": 138.6
+  },
+  {
+    "name": "EVT-070",
+    "tic_id": "TIC 100000070",
+    "stellar_teff_k": 4454.1,
+    "stellar_radius_rsun": 0.997,
+    "stellar_mass_msun": 0.805,
+    "orbital_period_days": 260.84,
+    "planet_radius_rearth": 2.2,
+    "distance_pc": 233.3
+  },
+  {
+    "name": "EVT-071",
+    "tic_id": "TIC 100000071",
+    "stellar_teff_k": 3700.1,
+    "stellar_radius_rsun": 0.994,
+    "stellar_mass_msun": 0.772,
+    "orbital_period_days": 194.43,
+    "planet_radius_rearth": 1.05,
+    "distance_pc": 86.7
+  },
+  {
+    "name": "EVT-072",
+    "tic_id": "TIC 100000072",
+    "stellar_teff_k": 3326.3,
+    "stellar_radius_rsun": 0.946,
+    "stellar_mass_msun": 1.163,
+    "orbital_period_days": 236.98,
+    "planet_radius_rearth": 3.75,
+    "distance_pc": 101.9
+  },
+  {
+    "name": "EVT-073",
+    "tic_id": "TIC 100000073",
+    "stellar_teff_k": 3679.9,
+    "stellar_radius_rsun": 0.801,
+    "stellar_mass_msun": 1.171,
+    "orbital_period_days": 249.18,
+    "planet_radius_rearth": 2.37,
+    "distance_pc": 24.1
+  },
+  {
+    "name": "EVT-074",
+    "tic_id": "TIC 100000074",
+    "stellar_teff_k": 5481.9,
+    "stellar_radius_rsun": 0.869,
+    "stellar_mass_msun": 0.626,
+    "orbital_period_days": 215.34,
+    "planet_radius_rearth": 2.01,
+    "distance_pc": 135.9
+  },
+  {
+    "name": "EVT-075",
+    "tic_id": "TIC 100000075",
+    "stellar_teff_k": 4377.2,
+    "stellar_radius_rsun": 0.703,
+    "stellar_mass_msun": 0.795,
+    "orbital_period_days": 269.54,
+    "planet_radius_rearth": 2.11,
+    "distance_pc": 141.4
+  },
+  {
+    "name": "EVT-076",
+    "tic_id": "TIC 100000076",
+    "stellar_teff_k": 4411.9,
+    "stellar_radius_rsun": 1.222,
+    "stellar_mass_msun": 0.742,
+    "orbital_period_days": 89.76,
+    "planet_radius_rearth": 0.97,
+    "distance_pc": 219.7
+  },
+  {
+    "name": "EVT-077",
+    "tic_id": "TIC 100000077",
+    "stellar_teff_k": 4669.9,
+    "stellar_radius_rsun": 0.794,
+    "stellar_mass_msun": 1.183,
+    "orbital_period_days": 186.78,
+    "planet_radius_rearth": 2.19,
+    "distance_pc": 128.7
+  },
+  {
+    "name": "EVT-078",
+    "tic_id": "TIC 100000078",
+    "stellar_teff_k": 4592.3,
+    "stellar_radius_rsun": 1.011,
+    "stellar_mass_msun": 0.974,
+    "orbital_period_days": 97.47,
+    "planet_radius_rearth": 1.83,
+    "distance_pc": 137.7
+  },
+  {
+    "name": "EVT-079",
+    "tic_id": "TIC 100000079",
+    "stellar_teff_k": 4937.8,
+    "stellar_radius_rsun": 1.052,
+    "stellar_mass_msun": 0.841,
+    "orbital_period_days": 213.82,
+    "planet_radius_rearth": 3.68,
+    "distance_pc": 112.2
+  },
+  {
+    "name": "EVT-080",
+    "tic_id": "TIC 100000080",
+    "stellar_teff_k": 4155.6,
+    "stellar_radius_rsun": 0.713,
+    "stellar_mass_msun": 0.92,
+    "orbital_period_days": 45.2,
+    "planet_radius_rearth": 0.92,
+    "distance_pc": 70.2
+  },
+  {
+    "name": "EVT-081",
+    "tic_id": "TIC 100000081",
+    "stellar_teff_k": 3513.5,
+    "stellar_radius_rsun": 1.281,
+    "stellar_mass_msun": 0.764,
+    "orbital_period_days": 187.96,
+    "planet_radius_rearth": 0.88,
+    "distance_pc": 227.8
+  },
+  {
+    "name": "EVT-082",
+    "tic_id": "TIC 100000082",
+    "stellar_teff_k": 3547.3,
+    "stellar_radius_rsun": 1.183,
+    "stellar_mass_msun": 0.797,
+    "orbital_period_days": 332.87,
+    "planet_radius_rearth": 2.65,
+    "distance_pc": 128.5
+  },
+  {
+    "name": "EVT-083",
+    "tic_id": "TIC 100000083",
+    "stellar_teff_k": 6024.5,
+    "stellar_radius_rsun": 0.731,
+    "stellar_mass_msun": 0.977,
+    "orbital_period_days": 360.49,
+    "planet_radius_rearth": 1.12,
+    "distance_pc": 45.4
+  },
+  {
+    "name": "EVT-084",
+    "tic_id": "TIC 100000084",
+    "stellar_teff_k": 6141.0,
+    "stellar_radius_rsun": 1.393,
+    "stellar_mass_msun": 1.051,
+    "orbital_period_days": 77.24,
+    "planet_radius_rearth": 3.7,
+    "distance_pc": 233.0
+  },
+  {
+    "name": "EVT-085",
+    "tic_id": "TIC 100000085",
+    "stellar_teff_k": 4495.0,
+    "stellar_radius_rsun": 0.731,
+    "stellar_mass_msun": 0.947,
+    "orbital_period_days": 233.67,
+    "planet_radius_rearth": 2.97,
+    "distance_pc": 169.7
+  },
+  {
+    "name": "EVT-086",
+    "tic_id": "TIC 100000086",
+    "stellar_teff_k": 5480.0,
+    "stellar_radius_rsun": 1.202,
+    "stellar_mass_msun": 1.139,
+    "orbital_period_days": 325.82,
+    "planet_radius_rearth": 2.96,
+    "distance_pc": 37.2
+  },
+  {
+    "name": "EVT-087",
+    "tic_id": "TIC 100000087",
+    "stellar_teff_k": 3731.8,
+    "stellar_radius_rsun": 0.776,
+    "stellar_mass_msun": 0.832,
+    "orbital_period_days": 391.08,
+    "planet_radius_rearth": 2.46,
+    "distance_pc": 64.2
+  },
+  {
+    "name": "EVT-088",
+    "tic_id": "TIC 100000088",
+    "stellar_teff_k": 5901.6,
+    "stellar_radius_rsun": 1.34,
+    "stellar_mass_msun": 1.132,
+    "orbital_period_days": 328.7,
+    "planet_radius_rearth": 1.76,
+    "distance_pc": 198.3
+  },
+  {
+    "name": "EVT-089",
+    "tic_id": "TIC 100000089",
+    "stellar_teff_k": 3242.5,
+    "stellar_radius_rsun": 0.98,
+    "stellar_mass_msun": 1.166,
+    "orbital_period_days": 296.02,
+    "planet_radius_rearth": 1.28,
+    "distance_pc": 72.8
+  },
+  {
+    "name": "EVT-090",
+    "tic_id": "TIC 100000090",
+    "stellar_teff_k": 4336.7,
+    "stellar_radius_rsun": 0.779,
+    "stellar_mass_msun": 0.824,
+    "orbital_period_days": 81.04,
+    "planet_radius_rearth": 1.49,
+    "distance_pc": 181.2
+  },
+  {
+    "name": "EVT-091",
+    "tic_id": "TIC 100000091",
+    "stellar_teff_k": 4223.4,
+    "stellar_radius_rsun": 1.275,
+    "stellar_mass_msun": 0.886,
+    "orbital_period_days": 242.46,
+    "planet_radius_rearth": 1.45,
+    "distance_pc": 59.6
+  },
+  {
+    "name": "EVT-092",
+    "tic_id": "TIC 100000092",
+    "stellar_teff_k": 4744.1,
+    "stellar_radius_rsun": 0.837,
+    "stellar_mass_msun": 1.04,
+    "orbital_period_days": 122.08,
+    "planet_radius_rearth": 1.8,
+    "distance_pc": 249.8
+  },
+  {
+    "name": "EVT-093",
+    "tic_id": "TIC 100000093",
+    "stellar_teff_k": 4285.7,
+    "stellar_radius_rsun": 0.607,
+    "stellar_mass_msun": 1.188,
+    "orbital_period_days": 282.08,
+    "planet_radius_rearth": 2.43,
+    "distance_pc": 128.7
+  },
+  {
+    "name": "EVT-094",
+    "tic_id": "TIC 100000094",
+    "stellar_teff_k": 4705.0,
+    "stellar_radius_rsun": 1.388,
+    "stellar_mass_msun": 0.854,
+    "orbital_period_days": 107.34,
+    "planet_radius_rearth": 1.57,
+    "distance_pc": 107.1
+  },
+  {
+    "name": "EVT-095",
+    "tic_id": "TIC 100000095",
+    "stellar_teff_k": 5847.1,
+    "stellar_radius_rsun": 0.753,
+    "stellar_mass_msun": 0.912,
+    "orbital_period_days": 187.44,
+    "planet_radius_rearth": 1.01,
+    "distance_pc": 48.7
+  },
+  {
+    "name": "EVT-096",
+    "tic_id": "TIC 100000096",
+    "stellar_teff_k": 5803.8,
+    "stellar_radius_rsun": 1.368,
+    "stellar_mass_msun": 0.797,
+    "orbital_period_days": 154.81,
+    "planet_radius_rearth": 1.52,
+    "distance_pc": 125.5
+  },
+  {
+    "name": "EVT-097",
+    "tic_id": "TIC 100000097",
+    "stellar_teff_k": 5958.7,
+    "stellar_radius_rsun": 0.623,
+    "stellar_mass_msun": 0.829,
+    "orbital_period_days": 365.97,
+    "planet_radius_rearth": 0.91,
+    "distance_pc": 120.4
+  },
+  {
+    "name": "EVT-098",
+    "tic_id": "TIC 100000098",
+    "stellar_teff_k": 3214.8,
+    "stellar_radius_rsun": 1.036,
+    "stellar_mass_msun": 0.688,
+    "orbital_period_days": 159.97,
+    "planet_radius_rearth": 2.08,
+    "distance_pc": 69.4
+  },
+  {
+    "name": "EVT-099",
+    "tic_id": "TIC 100000099",
+    "stellar_teff_k": 5197.9,
+    "stellar_radius_rsun": 1.385,
+    "stellar_mass_msun": 1.094,
+    "orbital_period_days": 346.33,
+    "planet_radius_rearth": 1.69,
+    "distance_pc": 118.2
+  },
+  {
+    "name": "EVT-100",
+    "tic_id": "TIC 100000100",
+    "stellar_teff_k": 4165.1,
+    "stellar_radius_rsun": 0.743,
+    "stellar_mass_msun": 1.092,
+    "orbital_period_days": 251.69,
+    "planet_radius_rearth": 2.63,
+    "distance_pc": 229.2
+  },
+  {
+    "name": "EVT-101",
+    "tic_id": "TIC 100000101",
+    "stellar_teff_k": 4432.5,
+    "stellar_radius_rsun": 0.893,
+    "stellar_mass_msun": 0.886,
+    "orbital_period_days": 91.85,
+    "planet_radius_rearth": 1.73,
+    "distance_pc": 134.5
+  },
+  {
+    "name": "EVT-102",
+    "tic_id": "TIC 100000102",
+    "stellar_teff_k": 4101.6,
+    "stellar_radius_rsun": 0.98,
+    "stellar_mass_msun": 1.133,
+    "orbital_period_days": 314.83,
+    "planet_radius_rearth": 2.11,
+    "distance_pc": 201.9
+  },
+  {
+    "name": "EVT-103",
+    "tic_id": "TIC 100000103",
+    "stellar_teff_k": 4067.7,
+    "stellar_radius_rsun": 1.108,
+    "stellar_mass_msun": 0.948,
+    "orbital_period_days": 346.5,
+    "planet_radius_rearth": 2.99,
+    "distance_pc": 200.1
+  },
+  {
+    "name": "EVT-104",
+    "tic_id": "TIC 100000104",
+    "stellar_teff_k": 4334.5,
+    "stellar_radius_rsun": 1.328,
+    "stellar_mass_msun": 0.653,
+    "orbital_period_days": 285.47,
+    "planet_radius_rearth": 2.71,
+    "distance_pc": 213.7
+  },
+  {
+    "name": "EVT-105",
+    "tic_id": "TIC 100000105",
+    "stellar_teff_k": 5704.9,
+    "stellar_radius_rsun": 0.708,
+    "stellar_mass_msun": 1.068,
+    "orbital_period_days": 34.5,
+    "planet_radius_rearth": 0.96,
+    "distance_pc": 207.3
+  },
+  {
+    "name": "EVT-106",
+    "tic_id": "TIC 100000106",
+    "stellar_teff_k": 4900.8,
+    "stellar_radius_rsun": 0.655,
+    "stellar_mass_msun": 1.139,
+    "orbital_period_days": 391.62,
+    "planet_radius_rearth": 1.07,
+    "distance_pc": 57.8
+  },
+  {
+    "name": "EVT-107",
+    "tic_id": "TIC 100000107",
+    "stellar_teff_k": 5387.9,
+    "stellar_radius_rsun": 1.203,
+    "stellar_mass_msun": 0.664,
+    "orbital_period_days": 29.69,
+    "planet_radius_rearth": 3.87,
+    "distance_pc": 20.7
+  },
+  {
+    "name": "EVT-108",
+    "tic_id": "TIC 100000108",
+    "stellar_teff_k": 3948.0,
+    "stellar_radius_rsun": 0.743,
+    "stellar_mass_msun": 1.036,
+    "orbital_period_days": 266.42,
+    "planet_radius_rearth": 0.83,
+    "distance_pc": 51.2
+  },
+  {
+    "name": "EVT-109",
+    "tic_id": "TIC 100000109",
+    "stellar_teff_k": 5764.6,
+    "stellar_radius_rsun": 1.347,
+    "stellar_mass_msun": 0.817,
+    "orbital_period_days": 25.89,
+    "planet_radius_rearth": 3.96,
+    "distance_pc": 54.7
+  },
+  {
+    "name": "EVT-110",
+    "tic_id": "TIC 100000110",
+    "stellar_teff_k": 3544.6,
+    "stellar_radius_rsun": 0.606,
+    "stellar_mass_msun": 1.064,
+    "orbital_period_days": 261.05,
+    "planet_radius_rearth": 2.72,
+    "distance_pc": 23.7
+  },
+  {
+    "name": "EVT-111",
+    "tic_id": "TIC 100000111",
+    "stellar_teff_k": 5130.8,
+    "stellar_radius_rsun": 1.252,
+    "stellar_mass_msun": 0.583,
+    "orbital_period_days": 67.44,
+    "planet_radius_rearth": 1.06,
+    "distance_pc": 222.2
+  },
+  {
+    "name": "EVT-112",
+    "tic_id": "TIC 100000112",
+    "stellar_teff_k": 5529.9,
+    "stellar_radius_rsun": 1.303,
+    "stellar_mass_msun": 1.173,
+    "orbital_period_days": 307.51,
+    "planet_radius_rearth": 2.95,
+    "distance_pc": 210.7
+  },
+  {
+    "name": "EVT-113",
+    "tic_id": "TIC 100000113",
+    "stellar_teff_k": 3408.1,
+    "stellar_radius_rsun": 1.265,
+    "stellar_mass_msun": 0.926,
+    "orbital_period_days": 184.78,
+    "planet_radius_rearth": 1.56,
+    "distance_pc": 143.2
+  },
+  {
+    "name": "EVT-114",
+    "tic_id": "TIC 100000114",
+    "stellar_teff_k": 3600.6,
+    "stellar_radius_rsun": 1.08,
+    "stellar_mass_msun": 0.85,
+    "orbital_period_days": 319.08,
+    "planet_radius_rearth": 3.73,
+    "distance_pc": 203.0
+  },
+  {
+    "name": "EVT-115",
+    "tic_id": "TIC 100000115",
+    "stellar_teff_k": 5692.9,
+    "stellar_radius_rsun": 0.659,
+    "stellar_mass_msun": 1.044,
+    "orbital_period_days": 137.13,
+    "planet_radius_rearth": 1.52,
+    "distance_pc": 80.8
+  },
+  {
+    "name": "EVT-116",
+    "tic_id": "TIC 100000116",
+    "stellar_teff_k": 6163.3,
+    "stellar_radius_rsun": 1.093,
+    "stellar_mass_msun": 1.102,
+    "orbital_period_days": 364.5,
+    "planet_radius_rearth": 1.36,
+    "distance_pc": 39.4
+  },
+  {
+    "name": "EVT-117",
+    "tic_id": "TIC 100000117",
+    "stellar_teff_k": 5112.8,
+    "stellar_radius_rsun": 1.0,
+    "stellar_mass_msun": 0.839,
+    "orbital_period_days": 339.31,
+    "planet_radius_rearth": 3.4,
+    "distance_pc": 35.2
+  },
+  {
+    "name": "EVT-118",
+    "tic_id": "TIC 100000118",
+    "stellar_teff_k": 5641.5,
+    "stellar_radius_rsun": 1.068,
+    "stellar_mass_msun": 1.192,
+    "orbital_period_days": 303.12,
+    "planet_radius_rearth": 1.8,
+    "distance_pc": 137.1
+  },
+  {
+    "name": "EVT-119",
+    "tic_id": "TIC 100000119",
+    "stellar_teff_k": 3614.2,
+    "stellar_radius_rsun": 0.755,
+    "stellar_mass_msun": 0.851,
+    "orbital_period_days": 43.81,
+    "planet_radius_rearth": 0.91,
+    "distance_pc": 102.3
+  },
+  {
+    "name": "EVT-120",
+    "tic_id": "TIC 100000120",
+    "stellar_teff_k": 4434.9,
+    "stellar_radius_rsun": 0.69,
+    "stellar_mass_msun": 0.894,
+    "orbital_period_days": 113.9,
+    "planet_radius_rearth": 1.0,
+    "distance_pc": 48.0
+  },
+  {
+    "name": "EVT-121",
+    "tic_id": "TIC 100000121",
+    "stellar_teff_k": 3366.3,
+    "stellar_radius_rsun": 1.096,
+    "stellar_mass_msun": 1.025,
+    "orbital_period_days": 213.35,
+    "planet_radius_rearth": 2.85,
+    "distance_pc": 100.7
+  },
+  {
+    "name": "EVT-122",
+    "tic_id": "TIC 100000122",
+    "stellar_teff_k": 3969.9,
+    "stellar_radius_rsun": 0.927,
+    "stellar_mass_msun": 1.104,
+    "orbital_period_days": 101.7,
+    "planet_radius_rearth": 3.69,
+    "distance_pc": 39.7
+  },
+  {
+    "name": "EVT-123",
+    "tic_id": "TIC 100000123",
+    "stellar_teff_k": 3701.4,
+    "stellar_radius_rsun": 0.647,
+    "stellar_mass_msun": 0.59,
+    "orbital_period_days": 239.81,
+    "planet_radius_rearth": 3.41,
+    "distance_pc": 248.8
+  },
+  {
+    "name": "EVT-124",
+    "tic_id": "TIC 100000124",
+    "stellar_teff_k": 5875.9,
+    "stellar_radius_rsun": 0.651,
+    "stellar_mass_msun": 0.72,
+    "orbital_period_days": 235.74,
+    "planet_radius_rearth": 3.28,
+    "distance_pc": 113.9
+  },
+  {
+    "name": "EVT-125",
+    "tic_id": "TIC 100000125",
+    "stellar_teff_k": 3311.7,
+    "stellar_radius_rsun": 1.301,
+    "stellar_mass_msun": 0.731,
+    "orbital_period_days": 90.29,
+    "planet_radius_rearth": 1.92,
+    "distance_pc": 23.8
+  },
+  {
+    "name": "EVT-126",
+    "tic_id": "TIC 100000126",
+    "stellar_teff_k": 3925.6,
+    "stellar_radius_rsun": 1.278,
+    "stellar_mass_msun": 0.77,
+    "orbital_period_days": 344.08,
+    "planet_radius_rearth": 1.43,
+    "distance_pc": 78.2
+  },
+  {
+    "name": "EVT-127",
+    "tic_id": "TIC 100000127",
+    "stellar_teff_k": 3719.5,
+    "stellar_radius_rsun": 1.061,
+    "stellar_mass_msun": 0.533,
+    "orbital_period_days": 266.74,
+    "planet_radius_rearth": 3.45,
+    "distance_pc": 234.5
+  },
+  {
+    "name": "EVT-128",
+    "tic_id": "TIC 100000128",
+    "stellar_teff_k": 3271.0,
+    "stellar_radius_rsun": 1.369,
+    "stellar_mass_msun": 0.69,
+    "orbital_period_days": 208.01,
+    "planet_radius_rearth": 2.53,
+    "distance_pc": 47.6
+  },
+  {
+    "name": "EVT-129",
+    "tic_id": "TIC 100000129",
+    "stellar_teff_k": 3481.9,
+    "stellar_radius_rsun": 1.301,
+    "stellar_mass_msun": 0.645,
+    "orbital_period_days": 398.89,
+    "planet_radius_rearth": 3.95,
+    "distance_pc": 244.0
+  },
+  {
+    "name": "EVT-130",
+    "tic_id": "TIC 100000130",
+    "stellar_teff_k": 4616.0,
+    "stellar_radius_rsun": 0.78,
+    "stellar_mass_msun": 1.051,
+    "orbital_period_days": 179.13,
+    "planet_radius_rearth": 1.48,
+    "distance_pc": 47.5
+  },
+  {
+    "name": "EVT-131",
+    "tic_id": "TIC 100000131",
+    "stellar_teff_k": 4437.9,
+    "stellar_radius_rsun": 1.181,
+    "stellar_mass_msun": 0.742,
+    "orbital_period_days": 282.13,
+    "planet_radius_rearth": 1.09,
+    "distance_pc": 175.7
+  },
+  {
+    "name": "EVT-132",
+    "tic_id": "TIC 100000132",
+    "stellar_teff_k": 5815.3,
+    "stellar_radius_rsun": 0.632,
+    "stellar_mass_msun": 1.017,
+    "orbital_period_days": 196.31,
+    "planet_radius_rearth": 3.36,
+    "distance_pc": 77.4
+  },
+  {
+    "name": "EVT-133",
+    "tic_id": "TIC 100000133",
+    "stellar_teff_k": 5180.0,
+    "stellar_radius_rsun": 0.686,
+    "stellar_mass_msun": 1.118,
+    "orbital_period_days": 152.77,
+    "planet_radius_rearth": 3.12,
+    "distance_pc": 60.1
+  },
+  {
+    "name": "EVT-134",
+    "tic_id": "TIC 100000134",
+    "stellar_teff_k": 5679.9,
+    "stellar_radius_rsun": 1.396,
+    "stellar_mass_msun": 1.071,
+    "orbital_period_days": 330.03,
+    "planet_radius_rearth": 0.8,
+    "distance_pc": 136.1
+  },
+  {
+    "name": "EVT-135",
+    "tic_id": "TIC 100000135",
+    "stellar_teff_k": 5385.1,
+    "stellar_radius_rsun": 0.94,
+    "stellar_mass_msun": 0.918,
+    "orbital_period_days": 87.72,
+    "planet_radius_rearth": 1.72,
+    "distance_pc": 52.1
+  },
+  {
+    "name": "EVT-136",
+    "tic_id": "TIC 100000136",
+    "stellar_teff_k": 5672.2,
+    "stellar_radius_rsun": 0.863,
+    "stellar_mass_msun": 1.032,
+    "orbital_period_days": 118.58,
+    "planet_radius_rearth": 0.93,
+    "distance_pc": 238.2
+  },
+  {
+    "name": "EVT-137",
+    "tic_id": "TIC 100000137",
+    "stellar_teff_k": 6094.1,
+    "stellar_radius_rsun": 1.286,
+    "stellar_mass_msun": 0.662,
+    "orbital_period_days": 366.64,
+    "planet_radius_rearth": 2.32,
+    "distance_pc": 121.0
+  },
+  {
+    "name": "EVT-138",
+    "tic_id": "TIC 100000138",
+    "stellar_teff_k": 6121.9,
+    "stellar_radius_rsun": 1.065,
+    "stellar_mass_msun": 0.981,
+    "orbital_period_days": 358.31,
+    "planet_radius_rearth": 1.24,
+    "distance_pc": 153.7
+  },
+  {
+    "name": "EVT-139",
+    "tic_id": "TIC 100000139",
+    "stellar_teff_k": 4837.4,
+    "stellar_radius_rsun": 0.699,
+    "stellar_mass_msun": 1.176,
+    "orbital_period_days": 314.75,
+    "planet_radius_rearth": 1.22,
+    "distance_pc": 186.9
+  },
+  {
+    "name": "EVT-140",
+    "tic_id": "TIC 100000140",
+    "stellar_teff_k": 5727.1,
+    "stellar_radius_rsun": 0.922,
+    "stellar_mass_msun": 1.181,
+    "orbital_period_days": 374.01,
+    "planet_radius_rearth": 0.89,
+    "distance_pc": 140.4
+  },
+  {
+    "name": "EVT-141",
+    "tic_id": "TIC 100000141",
+    "stellar_teff_k": 5429.7,
+    "stellar_radius_rsun": 0.614,
+    "stellar_mass_msun": 1.119,
+    "orbital_period_days": 146.95,
+    "planet_radius_rearth": 2.24,
+    "distance_pc": 136.0
+  },
+  {
+    "name": "EVT-142",
+    "tic_id": "TIC 100000142",
+    "stellar_teff_k": 4768.0,
+    "stellar_radius_rsun": 0.907,
+    "stellar_mass_msun": 0.908,
+    "orbital_period_days": 106.13,
+    "planet_radius_rearth": 3.95,
+    "distance_pc": 94.8
+  },
+  {
+    "name": "EVT-143",
+    "tic_id": "TIC 100000143",
+    "stellar_teff_k": 3962.8,
+    "stellar_radius_rsun": 1.158,
+    "stellar_mass_msun": 0.891,
+    "orbital_period_days": 344.08,
+    "planet_radius_rearth": 3.69,
+    "distance_pc": 148.7
+  },
+  {
+    "name": "EVT-144",
+    "tic_id": "TIC 100000144",
+    "stellar_teff_k": 4554.8,
+    "stellar_radius_rsun": 0.723,
+    "stellar_mass_msun": 0.634,
+    "orbital_period_days": 158.16,
+    "planet_radius_rearth": 1.17,
+    "distance_pc": 171.4
+  },
+  {
+    "name": "EVT-145",
+    "tic_id": "TIC 100000145",
+    "stellar_teff_k": 5731.1,
+    "stellar_radius_rsun": 0.837,
+    "stellar_mass_msun": 0.732,
+    "orbital_period_days": 317.07,
+    "planet_radius_rearth": 1.94,
+    "distance_pc": 92.8
+  },
+  {
+    "name": "EVT-146",
+    "tic_id": "TIC 100000146",
+    "stellar_teff_k": 4621.1,
+    "stellar_radius_rsun": 1.066,
+    "stellar_mass_msun": 0.885,
+    "orbital_period_days": 88.61,
+    "planet_radius_rearth": 2.17,
+    "distance_pc": 127.4
+  },
+  {
+    "name": "EVT-147",
+    "tic_id": "TIC 100000147",
+    "stellar_teff_k": 5028.7,
+    "stellar_radius_rsun": 0.815,
+    "stellar_mass_msun": 0.742,
+    "orbital_period_days": 227.54,
+    "planet_radius_rearth": 3.32,
+    "distance_pc": 202.1
+  },
+  {
+    "name": "EVT-148",
+    "tic_id": "TIC 100000148",
+    "stellar_teff_k": 3484.6,
+    "stellar_radius_rsun": 1.278,
+    "stellar_mass_msun": 0.734,
+    "orbital_period_days": 325.87,
+    "planet_radius_rearth": 3.82,
+    "distance_pc": 198.1
+  },
+  {
+    "name": "EVT-149",
+    "tic_id": "TIC 100000149",
+    "stellar_teff_k": 5254.5,
+    "stellar_radius_rsun": 0.75,
+    "stellar_mass_msun": 0.887,
+    "orbital_period_days": 125.32,
+    "planet_radius_rearth": 1.69,
+    "distance_pc": 158.3
+  },
+  {
+    "name": "EVT-150",
+    "tic_id": "TIC 100000150",
+    "stellar_teff_k": 3897.0,
+    "stellar_radius_rsun": 1.203,
+    "stellar_mass_msun": 1.012,
+    "orbital_period_days": 141.61,
+    "planet_radius_rearth": 0.9,
+    "distance_pc": 32.1
+  },
+  {
+    "name": "EVT-151",
+    "tic_id": "TIC 100000151",
+    "stellar_teff_k": 3935.6,
+    "stellar_radius_rsun": 1.227,
+    "stellar_mass_msun": 1.056,
+    "orbital_period_days": 382.98,
+    "planet_radius_rearth": 1.68,
+    "distance_pc": 35.9
+  },
+  {
+    "name": "EVT-152",
+    "tic_id": "TIC 100000152",
+    "stellar_teff_k": 5275.5,
+    "stellar_radius_rsun": 0.736,
+    "stellar_mass_msun": 0.917,
+    "orbital_period_days": 91.86,
+    "planet_radius_rearth": 2.01,
+    "distance_pc": 107.5
+  },
+  {
+    "name": "EVT-153",
+    "tic_id": "TIC 100000153",
+    "stellar_teff_k": 5792.2,
+    "stellar_radius_rsun": 0.657,
+    "stellar_mass_msun": 0.963,
+    "orbital_period_days": 35.44,
+    "planet_radius_rearth": 1.27,
+    "distance_pc": 158.5
+  },
+  {
+    "name": "EVT-154",
+    "tic_id": "TIC 100000154",
+    "stellar_teff_k": 5428.5,
+    "stellar_radius_rsun": 0.716,
+    "stellar_mass_msun": 0.542,
+    "orbital_period_days": 254.58,
+    "planet_radius_rearth": 2.0,
+    "distance_pc": 248.5
+  },
+  {
+    "name": "EVT-155",
+    "tic_id": "TIC 100000155",
+    "stellar_teff_k": 6111.8,
+    "stellar_radius_rsun": 0.963,
+    "stellar_mass_msun": 0.532,
+    "orbital_period_days": 148.96,
+    "planet_radius_rearth": 2.36,
+    "distance_pc": 170.9
+  },
+  {
+    "name": "EVT-156",
+    "tic_id": "TIC 100000156",
+    "stellar_teff_k": 4091.3,
+    "stellar_radius_rsun": 1.352,
+    "stellar_mass_msun": 1.04,
+    "orbital_period_days": 352.9,
+    "planet_radius_rearth": 1.3,
+    "distance_pc": 183.4
+  },
+  {
+    "name": "EVT-157",
+    "tic_id": "TIC 100000157",
+    "stellar_teff_k": 5179.4,
+    "stellar_radius_rsun": 0.792,
+    "stellar_mass_msun": 0.652,
+    "orbital_period_days": 339.6,
+    "planet_radius_rearth": 1.63,
+    "distance_pc": 191.3
+  },
+  {
+    "name": "EVT-158",
+    "tic_id": "TIC 100000158",
+    "stellar_teff_k": 4537.0,
+    "stellar_radius_rsun": 0.806,
+    "stellar_mass_msun": 1.001,
+    "orbital_period_days": 138.32,
+    "planet_radius_rearth": 1.39,
+    "distance_pc": 157.8
+  },
+  {
+    "name": "EVT-159",
+    "tic_id": "TIC 100000159",
+    "stellar_teff_k": 6034.7,
+    "stellar_radius_rsun": 1.294,
+    "stellar_mass_msun": 0.595,
+    "orbital_period_days": 317.21,
+    "planet_radius_rearth": 1.81,
+    "distance_pc": 178.1
+  },
+  {
+    "name": "EVT-160",
+    "tic_id": "TIC 100000160",
+    "stellar_teff_k": 3230.3,
+    "stellar_radius_rsun": 1.388,
+    "stellar_mass_msun": 1.03,
+    "orbital_period_days": 280.19,
+    "planet_radius_rearth": 1.11,
+    "distance_pc": 117.7
+  },
+  {
+    "name": "EVT-161",
+    "tic_id": "TIC 100000161",
+    "stellar_teff_k": 6110.3,
+    "stellar_radius_rsun": 0.677,
+    "stellar_mass_msun": 1.14,
+    "orbital_period_days": 284.63,
+    "planet_radius_rearth": 3.42,
+    "distance_pc": 154.3
+  },
+  {
+    "name": "EVT-162",
+    "tic_id": "TIC 100000162",
+    "stellar_teff_k": 5898.0,
+    "stellar_radius_rsun": 0.685,
+    "stellar_mass_msun": 1.17,
+    "orbital_period_days": 174.96,
+    "planet_radius_rearth": 0.93,
+    "distance_pc": 37.3
+  },
+  {
+    "name": "EVT-163",
+    "tic_id": "TIC 100000163",
+    "stellar_teff_k": 5459.3,
+    "stellar_radius_rsun": 1.162,
+    "stellar_mass_msun": 1.151,
+    "orbital_period_days": 82.61,
+    "planet_radius_rearth": 1.54,
+    "distance_pc": 121.4
+  },
+  {
+    "name": "EVT-164",
+    "tic_id": "TIC 100000164",
+    "stellar_teff_k": 5506.3,
+    "stellar_radius_rsun": 0.76,
+    "stellar_mass_msun": 0.657,
+    "orbital_period_days": 150.62,
+    "planet_radius_rearth": 2.0,
+    "distance_pc": 126.6
+  },
+  {
+    "name": "EVT-165",
+    "tic_id": "TIC 100000165",
+    "stellar_teff_k": 3621.8,
+    "stellar_radius_rsun": 1.339,
+    "stellar_mass_msun": 0.809,
+    "orbital_period_days": 384.46,
+    "planet_radius_rearth": 1.18,
+    "distance_pc": 229.1
+  },
+  {
+    "name": "EVT-166",
+    "tic_id": "TIC 100000166",
+    "stellar_teff_k": 4443.5,
+    "stellar_radius_rsun": 0.967,
+    "stellar_mass_msun": 0.826,
+    "orbital_period_days": 138.21,
+    "planet_radius_rearth": 1.5,
+    "distance_pc": 153.5
+  },
+  {
+    "name": "EVT-167",
+    "tic_id": "TIC 100000167",
+    "stellar_teff_k": 4069.8,
+    "stellar_radius_rsun": 0.777,
+    "stellar_mass_msun": 1.16,
+    "orbital_period_days": 288.48,
+    "planet_radius_rearth": 1.46,
+    "distance_pc": 239.1
+  },
+  {
+    "name": "EVT-168",
+    "tic_id": "TIC 100000168",
+    "stellar_teff_k": 4001.5,
+    "stellar_radius_rsun": 1.205,
+    "stellar_mass_msun": 0.647,
+    "orbital_period_days": 365.9,
+    "planet_radius_rearth": 1.94,
+    "distance_pc": 236.2
+  },
+  {
+    "name": "EVT-169",
+    "tic_id": "TIC 100000169",
+    "stellar_teff_k": 4544.0,
+    "stellar_radius_rsun": 1.152,
+    "stellar_mass_msun": 0.787,
+    "orbital_period_days": 206.65,
+    "planet_radius_rearth": 1.41,
+    "distance_pc": 87.5
+  },
+  {
+    "name": "EVT-170",
+    "tic_id": "TIC 100000170",
+    "stellar_teff_k": 3811.4,
+    "stellar_radius_rsun": 1.379,
+    "stellar_mass_msun": 0.861,
+    "orbital_period_days": 126.01,
+    "planet_radius_rearth": 3.1,
+    "distance_pc": 172.2
+  },
+  {
+    "name": "EVT-171",
+    "tic_id": "TIC 100000171",
+    "stellar_teff_k": 6151.3,
+    "stellar_radius_rsun": 0.906,
+    "stellar_mass_msun": 0.952,
+    "orbital_period_days": 251.3,
+    "planet_radius_rearth": 1.89,
+    "distance_pc": 117.0
+  },
+  {
+    "name": "EVT-172",
+    "tic_id": "TIC 100000172",
+    "stellar_teff_k": 5422.2,
+    "stellar_radius_rsun": 1.361,
+    "stellar_mass_msun": 0.817,
+    "orbital_period_days": 265.88,
+    "planet_radius_rearth": 1.43,
+    "distance_pc": 105.3
+  },
+  {
+    "name": "EVT-173",
+    "tic_id": "TIC 100000173",
+    "stellar_teff_k": 4009.0,
+    "stellar_radius_rsun": 0.605,
+    "stellar_mass_msun": 0.62,
+    "orbital_period_days": 92.46,
+    "planet_radius_rearth": 1.83,
+    "distance_pc": 191.5
+  },
+  {
+    "name": "EVT-174",
+    "tic_id": "TIC 100000174",
+    "stellar_teff_k": 4104.1,
+    "stellar_radius_rsun": 0.988,
+    "stellar_mass_msun": 1.102,
+    "orbital_period_days": 13.92,
+    "planet_radius_rearth": 0.84,
+    "distance_pc": 105.4
+  },
+  {
+    "name": "EVT-175",
+    "tic_id": "TIC 100000175",
+    "stellar_teff_k": 4201.2,
+    "stellar_radius_rsun": 0.85,
+    "stellar_mass_msun": 0.635,
+    "orbital_period_days": 37.19,
+    "planet_radius_rearth": 2.18,
+    "distance_pc": 43.7
+  },
+  {
+    "name": "EVT-176",
+    "tic_id": "TIC 100000176",
+    "stellar_teff_k": 5997.0,
+    "stellar_radius_rsun": 0.914,
+    "stellar_mass_msun": 0.733,
+    "orbital_period_days": 320.23,
+    "planet_radius_rearth": 3.02,
+    "distance_pc": 242.1
+  },
+  {
+    "name": "EVT-177",
+    "tic_id": "TIC 100000177",
+    "stellar_teff_k": 5034.9,
+    "stellar_radius_rsun": 0.809,
+    "stellar_mass_msun": 1.119,
+    "orbital_period_days": 79.68,
+    "planet_radius_rearth": 3.43,
+    "distance_pc": 129.4
+  },
+  {
+    "name": "EVT-178",
+    "tic_id": "TIC 100000178",
+    "stellar_teff_k": 4862.2,
+    "stellar_radius_rsun": 0.835,
+    "stellar_mass_msun": 1.166,
+    "orbital_period_days": 12.08,
+    "planet_radius_rearth": 3.74,
+    "distance_pc": 73.6
+  },
+  {
+    "name": "EVT-179",
+    "tic_id": "TIC 100000179",
+    "stellar_teff_k": 3624.6,
+    "stellar_radius_rsun": 0.926,
+    "stellar_mass_msun": 1.041,
+    "orbital_period_days": 55.88,
+    "planet_radius_rearth": 2.0,
+    "distance_pc": 151.3
+  },
+  {
+    "name": "EVT-180",
+    "tic_id": "TIC 100000180",
+    "stellar_teff_k": 5127.6,
+    "stellar_radius_rsun": 1.114,
+    "stellar_mass_msun": 0.784,
+    "orbital_period_days": 112.19,
+    "planet_radius_rearth": 1.42,
+    "distance_pc": 22.3
+  }
+]

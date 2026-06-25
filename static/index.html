@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Exoplanet Candidate Prioritizer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="stars"></div>
+  <div class="app">
+    <header class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">TESS Live · Roman-Ready · SETI Edition · Agilegallie</p>
+        <h1>Exoplanet Candidate Prioritizer</h1>
+        <p class="subtitle">
+          Vet transit candidates from live TESS data, score habitability, and prioritize
+          worlds that may host life — built for SETI and the upcoming Roman Space Telescope era.
+        </p>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-value" id="statMode">TESS</span><span class="stat-label">Data source</span></div>
+        <div class="stat"><span class="stat-value" id="statPriority">—</span><span class="stat-label">SETI priority</span></div>
+      </div>
+    </header>
+
+    <div class="mode-switch">
+      <button class="mode-btn active" data-mode="tess">Live TESS</button>
+      <button class="mode-btn" data-mode="archive">ML Archive</button>
+    </div>
+
+    <main class="layout">
+      <aside class="panel sidebar" id="sidebar">
+        <div class="panel-header" id="sidebarHeader">
+          <h2>TESS Targets</h2>
+          <form id="tessSearchForm" class="search-form">
+            <input id="tessQuery" type="text" placeholder="TIC ID or target name (e.g. TOI-700)" />
+            <button class="btn primary" type="submit">Analyze</button>
+          </form>
+          <div class="chip-row" id="featuredChips"></div>
+        </div>
+        <div class="candidate-list hidden" id="archiveList"></div>
+        <div class="tess-hint" id="tessHint">
+          <p>Search any TIC ID to download real TESS light curves via MAST, detect transits with BLS, and score habitability.</p>
+          <p class="roman-note">Roman Space Telescope launches August 2026 — this pipeline is designed to scale to Roman's exoplanet flood.</p>
+        </div>
+      </aside>
+
+      <section class="panel workspace">
+        <div class="workspace-header">
+          <div>
+            <h2 id="candidateTitle">Search a TESS target</h2>
+            <p class="candidate-meta" id="candidateMeta"></p>
+          </div>
+          <div class="nav-buttons hidden" id="archiveNav">
+            <button id="prevBtn" class="btn ghost" disabled>← Previous</button>
+            <button id="nextBtn" class="btn ghost" disabled>Next →</button>
+          </div>
+        </div>
+
+        <div class="score-grid" id="scoreGrid"></div>
+
+        <div class="view-tabs" id="viewTabs">
+          <button class="tab active" data-view="global">Global View</button>
+          <button class="tab" data-view="folded">Folded View</button>
+          <button class="tab shap-tab" data-view="shap">SHAP Values</button>
+        </div>
+
+        <div class="plot-frame">
+          <img id="plotImage" alt="Light curve plot" class="hidden" />
+          <div class="plot-placeholder" id="plotPlaceholder">Enter a TIC ID or pick a featured target to begin.</div>
+          <div class="loading hidden" id="plotLoading">Fetching TESS data from MAST…</div>
+        </div>
+
+        <article class="narrative" id="narrative"></article>
+
+        <section class="shap-table-wrap hidden" id="shapSection">
+          <h3>Top explanatory features (ML archive)</h3>
+          <table class="shap-table" id="shapTable">
+            <thead><tr><th>Feature</th><th>SHAP impact</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </section>
+
+        <section class="tess-metrics hidden" id="tessMetrics">
+          <h3>TESS detection metrics</h3>
+          <div class="score-grid" id="tessMetricGrid"></div>
+        </section>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Independent project by Agilegallie · Not affiliated with NASA Space Apps reference repo · Built for SETI candidate prioritization</p>
+    </footer>
+  </div>
+  <script src="/static/app.js"></script>
+</body>
+</html>
