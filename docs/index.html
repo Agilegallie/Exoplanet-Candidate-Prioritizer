@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>Exoplanet Candidate Prioritizer — SETI & Roman-Ready Vetting</title>
+  <meta name="description" content="A vetting tool for exoplanet candidates that may host life, with live TESS data and pipelines built for the Nancy Grace Roman Space Telescope.">
+  <meta property="og:title" content="Exoplanet Candidate Prioritizer — SETI Vetting">
+  <meta property="og:description" content="Prioritizing exoplanet candidates for SETI observations with live light curve analysis and habitability scoring.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://Agilegallie.github.io/Exoplanet-Candidate-Prioritizer">
+  
+  <!-- Favicon -->
+  <link rel="icon" href="https://www.gstatic.com/images/branding/productlogos/sites_2026/v2/ico/sites_2026_16dp.ico">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Twinkling Starry Background -->
+  <div id="stars"></div>
+  <div id="stars2"></div>
+  <div id="stars3"></div>
+
+  <!-- Glassmorphic Header -->
+  <header>
+    <div class="header-container">
+      <a href="#" class="logo">
+        <span class="logo-icon">📡</span>
+        <span class="logo-text">SETI Prioritizer</span>
+      </a>
+      <nav>
+        <ul>
+          <li><a href="#countdown">Roman Launch</a></li>
+          <li><a href="#prioritizer">Vetting search</a></li>
+          <li><a href="#api">API Sandbox</a></li>
+          <li><a href="#science">SETI & Roman</a></li>
+        </ul>
+      </nav>
+      <div class="nav-right">
+        <a href="https://github.com/Agilegallie/Exoplanet-Candidate-Prioritizer" target="_blank" class="btn btn-outline btn-sm">GitHub Code</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-container">
+      <div class="hero-badge">SETI & Astro-Biology Vetting Pipeline</div>
+      <h1>Vetting Candidates for <span class="gradient-text">ET Life</span></h1>
+      <p class="hero-subtitle">
+        Analyze live TESS light curves, estimate planet parameters, score habitability, and rank candidates to generate direct vetting narratives for SETI follow-up.
+      </p>
+      
+      <!-- Roman Countdown Widget -->
+      <div id="countdown" class="countdown-wrapper glass">
+        <div class="countdown-title">🚀 Nancy Grace Roman Space Telescope Launch Countdown</div>
+        <div class="countdown-timer">
+          <div class="time-block">
+            <span id="days">--</span>
+            <label>Days</label>
+          </div>
+          <div class="time-block">
+            <span id="hours">--</span>
+            <label>Hours</label>
+          </div>
+          <div class="time-block">
+            <span id="minutes">--</span>
+            <label>Mins</label>
+          </div>
+          <div class="time-block">
+            <span id="seconds">--</span>
+            <label>Secs</label>
+          </div>
+        </div>
+        <div class="countdown-footer">August 30, 2026 — Opening the floodgates for 100,000+ new exoplanets</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Vetting Search Section -->
+  <section id="prioritizer" class="prioritizer-section">
+    <div class="section-title-wrap">
+      <h2 class="section-title">Habitable Zone Candidate Vetting</h2>
+      <p class="section-subtitle">Search a TIC (TESS Input Catalog) ID or choose a featured target to estimate transit confidence, HZ parameters, and SETI priority.</p>
+    </div>
+
+    <!-- Search Bar & Presets -->
+    <div class="search-container">
+      <div class="search-box-wrap">
+        <input type="text" id="tic-search-input" placeholder="Enter TIC ID or Target Name (e.g. TOI-700, TIC 150428135)..." aria-label="Search TIC ID">
+        <button id="tic-search-btn" class="btn btn-primary">Analyze Target</button>
+      </div>
+      <div class="search-presets">
+        <span>Featured Targets:</span>
+        <button class="preset-tag active" data-target="toi700">TOI-700 d (HZ Planet)</button>
+        <button class="preset-tag" data-target="tic150">TIC 150428135 (Eclipsing Binary)</button>
+        <button class="preset-tag" data-target="kepler22">Kepler-22 b (Super-Earth)</button>
+        <button class="preset-tag" data-target="noisy">TIC 27281075 (Noisy Signal)</button>
+      </div>
+    </div>
+
+    <!-- Simulator Layout -->
+    <div class="vetting-display-card card">
+      <div class="vetting-grid">
+        <!-- Folded Light Curve Canvas -->
+        <div class="lc-plot-panel">
+          <div class="panel-header">
+            <h4>📈 Folded Light Curve (MAST BLS Fit)</h4>
+            <span class="status-tag" id="lc-status">BLS Orbit Match</span>
+          </div>
+          <div class="canvas-wrap">
+            <canvas id="lc-plot-canvas"></canvas>
+          </div>
+          <p class="plot-caption">
+            Relative stellar flux folded by period. The solid line represents the Box Least Squares (BLS) transit model fit.
+          </p>
+        </div>
+
+        <!-- Readouts & Narrative Panel -->
+        <div class="vetting-readout-panel">
+          <!-- Parameter grid -->
+          <div class="param-grid">
+            <div class="param-box">
+              <div class="param-label">Estimated Radius</div>
+              <div class="param-val" id="val-radius">1.19 R<sub>&oplus;</sub></div>
+            </div>
+            <div class="param-box">
+              <div class="param-label">Transit SNR</div>
+              <div class="param-val" id="val-snr">28.4 dB</div>
+            </div>
+            <div class="param-box">
+              <div class="param-label">Habitability Index</div>
+              <div class="param-val text-neon" id="val-habitability">92.0%</div>
+            </div>
+            <div class="param-box">
+              <div class="param-label">Vetting Confidence</div>
+              <div class="param-val" id="val-confidence">99.8%</div>
+            </div>
+          </div>
+
+          <!-- Priority circular display -->
+          <div class="priority-score-wrap">
+            <div class="priority-gauge">
+              <svg viewBox="0 0 100 100" width="120" height="120">
+                <circle cx="50" cy="50" r="40" class="gauge-bg" />
+                <circle cx="50" cy="50" r="40" class="gauge-fill" id="priority-ring" stroke-dasharray="251.2" stroke-dashoffset="25.1" />
+              </svg>
+              <div class="gauge-label-wrap">
+                <span class="gauge-label-title">SETI Priority</span>
+                <span class="gauge-label-val" id="priority-text">HIGH</span>
+              </div>
+            </div>
+            <div class="priority-score-details">
+              <h4 id="target-name-display">TOI-700 d</h4>
+              <p>Classification: <strong id="class-display">Habitable Zone Planet</strong></p>
+              <p>SETI Rank Score: <strong id="score-display">94/100</strong></p>
+            </div>
+          </div>
+
+          <!-- Narrative box -->
+          <div class="narrative-box">
+            <h4>Narrative Vetting Log</h4>
+            <div class="narrative-content" id="narrative-text">
+              Target is a rocky, Earth-sized candidate orbiting in the habitable zone of an M-dwarf host star. Transit signals fit perfectly with BLS periodic templates. Stellar activity is low. Highly recommended for targeted SETI radio and optical scans due to low stellar wind and liquid water potential.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Developer API Section -->
+  <section id="api" class="api-section">
+    <div class="section-title-wrap">
+      <h2 class="section-title">Developer API Sandbox</h2>
+      <p class="section-subtitle">Test endpoints locally or inspect the payload formats returned by the live prioritizer microservice.</p>
+    </div>
+
+    <div class="api-grid card">
+      <!-- Left column: Endpoint list -->
+      <div class="api-endpoints-column">
+        <button class="api-endpoint-btn active" data-endpoint="analyze">
+          <span class="method">GET</span>
+          <span class="path">/api/tess/analyze?q=TOI-700</span>
+        </button>
+        <button class="api-endpoint-btn" data-endpoint="plot">
+          <span class="method">GET</span>
+          <span class="path">/api/tess/plot?q=TOI-700</span>
+        </button>
+        <button class="api-endpoint-btn" data-endpoint="featured">
+          <span class="method">GET</span>
+          <span class="path">/api/tess/featured</span>
+        </button>
+        
+        <div class="api-desc-box">
+          <h4>Endpoint Description</h4>
+          <p id="api-description">Runs BLS transit search, estimates planetary radius, computes habitable zone boundaries, scores SETI priorities, and creates the narrative log for TIC 27281075 / TOI-700.</p>
+        </div>
+      </div>
+
+      <!-- Right column: Console / Response code box -->
+      <div class="api-console-column">
+        <div class="console-header">
+          <span>HTTP Response Output</span>
+          <button id="api-trigger-btn" class="btn btn-primary btn-sm">Send Request</button>
+        </div>
+        <div class="console-body">
+          <pre><code id="api-response-code">{
+  "status": "success",
+  "tic_id": "TOI-700",
+  "results": {
+    "period_days": 37.426,
+    "depth_ppm": 1200,
+    "estimated_radius_r_earth": 1.19,
+    "habitability_score": 0.92,
+    "vetting_score": 0.998,
+    "seti_priority": "HIGH",
+    "seti_rank_score": 94
+  }
+}</code></pre>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Science Details & Roman Space section -->
+  <section id="science" class="science-section">
+    <div class="about-grid">
+      <div class="about-content">
+        <div class="section-title-wrap text-left">
+          <span class="section-tag">Nancy Grace Roman Telescope</span>
+          <h2 class="section-title">Scaling for the August 2026 Roman Mission</h2>
+        </div>
+        <p>
+          The Nancy Grace Roman Space Telescope, launching on <strong>August 30, 2026</strong>, will monitor millions of stars in the galactic bulge to discover 100,000+ new worlds using gravitational microlensing and wide-field transits.
+        </p>
+        <p>
+          Our candidate prioritizer is built to handle this data flood. Its core vetting framework scales automatically, computing transit features, matching signal parameters to stellar models, and compiling habitability scores in a fraction of the time of standard manual pipelines.
+        </p>
+        
+        <div class="science-bullets">
+          <div class="bullet-item">
+            <span class="bullet-icon">🪐</span>
+            <div>
+              <h5>Habitable Zone Calculations</h5>
+              <p>Calculates inner and outer habitable boundaries based on stellar luminosity and effective temperature, scoring candidates based on incident stellar flux.</p>
+            </div>
+          </div>
+          <div class="bullet-item">
+            <span class="bullet-icon">🛰️</span>
+            <div>
+              <h5>SETI Handoff Priority</h5>
+              <p>Ranks targets based on planet size, orbit stability, and atmospheric temperatures, generating clean summaries for target list prioritization in listening campaigns.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-visuals">
+        <!-- Custom space visualizer representing signal capture -->
+        <div class="space-radar-graphic">
+          <div class="radar-sweep"></div>
+          <div class="signal-ping ping-1"></div>
+          <div class="signal-ping ping-2"></div>
+          <div class="radar-star"></div>
+          <div class="radar-card glass">
+            <h4>📡 SETI Priority Matrix</h4>
+            <ul>
+              <li>Incident Flux HZ Match</li>
+              <li>Atmosphere Suitability</li>
+              <li>XGBoost Signal Score</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Resources, Links & Socials Section -->
+  <section id="resources" class="resources-section">
+    <div class="section-title-wrap">
+      <h2 class="section-title">Resources & Repositories</h2>
+      <p class="section-subtitle">Access code repository links, sister projects, and NASA data archives.</p>
+    </div>
+
+    <div class="resources-grid">
+      <!-- Exoplanet Candidate Prioritizer Repo -->
+      <a href="https://github.com/Agilegallie/Exoplanet-Candidate-Prioritizer" target="_blank" class="resource-card glass">
+        <div class="resource-icon">📡</div>
+        <h3>Candidate Prioritizer Repository</h3>
+        <p>Inspect the live API services, models, and Docker configuration driving the SETI vetting backend.</p>
+        <span class="resource-link-text">Browse Repository &rarr;</span>
+      </a>
+
+      <!-- Exoplanet Vetting Tool Repo (Sister) -->
+      <a href="https://github.com/Agilegallie/Exoplanet-Vetting-Tool" target="_blank" class="resource-card glass">
+        <div class="resource-icon">🛰️</div>
+        <h3>Exoplanet Vetting Tool</h3>
+        <p>View the sister project for automated Kepler and TESS classifier backends (LightGBM, XGBoost, CatBoost).</p>
+        <span class="resource-link-text">Browse Vetting Tool &rarr;</span>
+      </a>
+
+      <!-- MAST Portal -->
+      <a href="https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html" target="_blank" class="resource-card glass">
+        <div class="resource-icon">📊</div>
+        <h3>MAST Portal</h3>
+        <p>Access the Mikulski Archive for Space Telescopes to search raw TESS observations and light curves.</p>
+        <span class="resource-link-text">Open MAST Archive &rarr;</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-brand">
+        <h4>Exoplanet Candidate Prioritizer</h4>
+        <p>A SETI & Roman-ready open-source pipeline by Brett Gallie.</p>
+      </div>
+      
+      <div class="footer-socials">
+        <a href="https://github.com/Agilegallie" target="_blank" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/brett-gallie" target="_blank" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+        </a>
+        <a href="https://www.youtube.com/@brettgallie" target="_blank" aria-label="YouTube">
+          <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M10 15l5.19-3L10 9v6m11.56-7.83c.13.47.22 1.1.28 1.9.07.8.1 1.49.1 2.06v1.74c0 .57-.03 1.26-.1 2.06-.06.8-.15 1.43-.28 1.9a2.5 2.5 0 0 1-1.76 1.76c-.48.13-1.22.22-2.22.28-1 .06-2 .1-3 .1h-2.4c-1 0-2-.04-3-.1-1-.06-1.74-.15-2.22-.28a2.5 2.5 0 0 1-1.76-1.76c-.13-.47-.22-1.1-.28-1.9-.07-.8-.1-1.49-.1-2.06v-1.74c0-.57.03-1.26.1-2.06.06-.8.15-1.43.28-1.9a2.5 2.5 0 0 1 1.76-1.76c.48-.13 1.22-.22 2.22-.28 1-.06 2-.1 3-.1h2.4c1 0 2 .04 3 .1 1 .06 1.74.15 2.22.28a2.5 2.5 0 0 1 1.76 1.76M12 2A10 10 0 0 0 2 12a10 10 0 0 0 10 10 10 10 0 0 0 10-10A10 10 0 0 0 12 2z"/></svg>
+        </a>
+        <a href="https://x.com/Brett_Gallie" target="_blank" aria-label="Twitter">
+          <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1.91 3.56-.7 0-1.37-.2-1.95-.53v.05c0 2.08 1.48 3.82 3.44 4.21a4.22 4.22 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.98 8.6 8.6 0 0 1-5.36 1.84c-.35 0-.69-.02-1.03-.06A12.08 12.08 0 0 0 6.29 20c7.56 0 11.69-6.27 11.69-11.7 0-.18 0-.36-.01-.53.8-.59 1.49-1.32 2.05-2.15v-.02z"/></svg>
+        </a>
+        <a href="https://agilebrett.substack.com/" target="_blank" aria-label="Substack">
+          <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M22.5 6.908H1.5V3.882h21v3.026zm0 5.29H1.5V9.172h21v3.026zM1.5 14.462v5.656L12 24l10.5-3.882v-5.656H1.5z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Brett Gallie. All Rights Reserved. Exoplanet Candidate Prioritizer is licensed under the MIT License.</p>
+    </div>
+  </footer>
+
+  <!-- Script File -->
+  <script src="app.js"></script>
+</body>
+</html>
